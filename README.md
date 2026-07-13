@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1 data-importer="text" align="left">Hey there! 👋</h1>
 
-<!--
-**Biancaxs/Biancaxs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###
 
-Here are some ideas to get you started:
+<p data-importer="text" align="left">My name is Bianca, and I'm a Frontend Developer in Progress.</p>
+<p data-importer="text" align="left">Currently learning JavaScript, React, and modern web technologies while building real-world projects and expanding my development skills.</p>
+<p data-importer="text" align="left">Passionate about clean interfaces, typography, and creating intuitive digital experiences.</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###
+
+<h3 data-importer="text" align="left">Fun Facts</h3>
+
+<p data-importer="text" align="left">🎨 I enjoy typography and design<br>📖 Always learning through projects<br>🚀 Building my developer portfolio one project at a time</p>
